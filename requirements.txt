@@ -1,0 +1,5 @@
+openai==2.53.0
+pymongo==4.17.0
+python-dotenv==1.2.2
+gradio==6.26.0
+pydantic==2.13.4
